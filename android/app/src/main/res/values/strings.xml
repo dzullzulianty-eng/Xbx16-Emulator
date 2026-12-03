@@ -174,7 +174,7 @@
   <string name="settings_force_low_load_desc">Temporarily applies 1x render scale, uncapped frame rate off, FXAA off and bilinear upscaling even when a game has its own overrides. Saved per-game values are preserved and return when this is turned off.</string>
   <string name="settings_force_low_load_active">Low-load enforcement is active. The controls below still edit your saved global values, but the forced limits are used for every newly launched game.</string>
   <string name="settings_low_load_applied">Low-load profile applied. Restart the game for the changes to take effect.</string>
-  <string name="settings_mali_driver_hint">Mali GPU detected: use the phone's Vulkan system driver unless you have a driver package confirmed for this exact GPU. Turnip is for Adreno, not Mali.</string>
+  <string name="settings_mali_driver_hint">Mali GPU detected: use the phone&apos;s Vulkan system driver unless you have a driver package confirmed for this exact GPU. Turnip is for Adreno, not Mali.</string>
   <string name="settings_device_diagnostics">Device compatibility report</string>
   <string name="settings_thermal_warning">Android reports elevated thermal status: %1$s. Stop the game if the phone becomes very hot; the emulator cannot actively cool the hardware.</string>
   <string name="settings_thermal_manager">Adaptive CPU / GPU thermal management</string>
@@ -184,7 +184,7 @@
   <string name="settings_thermal_recovered_toast">Thermal status is back to normal. The saved graphics profile has been restored.</string>
   <string name="settings_copy_report">Copy report</string>
   <string name="settings_diagnostics_done">Done</string>
-  <string name="game_settings_low_load_forced">Force low-load is enabled. This game's saved graphics overrides are preserved, but the launch uses the low-load limits until the global switch is turned off.</string>
+  <string name="game_settings_low_load_forced">Force low-load is enabled. This game&apos;s saved graphics overrides are preserved, but the launch uses the low-load limits until the global switch is turned off.</string>
   <string name="settings_diagnostics_copied">Compatibility report copied</string>
   <string name="settings_section_graphics">Graphics</string>
   <string name="settings_section_logs">Logs</string>
