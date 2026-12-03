@@ -101,14 +101,17 @@ jobs:
           cat > "$RUNNER_TEMP/maven-mirror.init.gradle" <<'GRADLE'
           def mirror = 'https://maven-central.storage-download.googleapis.com/maven2/'
 
-          gradle.beforeProject { project ->
-              project.buildscript.repositories {
+          gradle.settingsEvaluated { settings ->
+              settings.dependencyResolutionManagement.repositories {
                   maven {
                       name = 'GoogleMavenMirror'
                       url = uri(mirror)
                   }
               }
-              project.repositories {
+          }
+
+          gradle.beforeProject { project ->
+              project.buildscript.repositories {
                   maven {
                       name = 'GoogleMavenMirror'
                       url = uri(mirror)
